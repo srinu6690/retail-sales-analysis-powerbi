@@ -33,6 +33,6 @@ An interactive Power BI dashboard designed to analyze retail sales performance, 
 ## 📂 Repository Structure
 - `Retail_Sales_Analytics_Raw_Data.pbix` — Interactive Power BI report file
 - `Retail_Sales_Analytics_Raw_Data.xlsx` — Source dataset
-- `dashboard.png` — High-resolution dashboard preview
+- `Dashboard.png` — High-resolution dashboard preview
 - `README.md` — Project documentation
 
