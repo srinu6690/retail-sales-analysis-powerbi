@@ -35,4 +35,4 @@ An interactive Power BI dashboard designed to analyze retail sales performance, 
 - `Retail_Sales_Analytics_Raw_Data.xlsx` — Source dataset
 - `dashboard.png` — High-resolution dashboard preview
 - `README.md` — Project documentation
--
+
